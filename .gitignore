@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .env
 .ipynb_checkpoints/
+# Large trained ML models
+models/*.pkl
+# Large/raw datasets
+data/raw/*
