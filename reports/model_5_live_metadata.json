@@ -1,0 +1,33 @@
+{
+  "selected": "boost_history_small",
+  "features": [
+    "pH",
+    "Temperature (\u00b0C)",
+    "sin_hour",
+    "cos_hour",
+    "pH_15m",
+    "pH_30m",
+    "pH_60m",
+    "Temperature (\u00b0C)_15m",
+    "Temperature (\u00b0C)_30m",
+    "Temperature (\u00b0C)_60m"
+  ],
+  "held_ponds": [
+    "ara2_0f143c64",
+    "ara2_3ed4df8e",
+    "ara2_573a2826",
+    "ara2_6ca69422"
+  ],
+  "validation_start": "2026-01-05 18:03:23.400000",
+  "test_start": "2026-01-18 08:54:31.200000",
+  "history_coverage": 0.9250925384765244,
+  "target": "current measured DO",
+  "training_ph_range": [
+    5.3,
+    9.08
+  ],
+  "training_temperature_range": [
+    21.0,
+    30.6
+  ]
+}

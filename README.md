@@ -530,6 +530,26 @@ These features are part of the future development scope and are not yet implemen
 
 ---
 
+## Model 5 live monitoring experiment
+
+The [live monitoring guide](reports/model_5_live_guide.md) covers the virtual DO estimator, its evaluation, ESP32 serial input, and field checks. The model remains experimental and is unsuitable for low-oxygen safety alerts. Open [the monitoring notebook](notebooks/05_Model_5_Live_Monitoring.ipynb) for the results.
+
+Model 5 estimates current dissolved oxygen from pH, temperature and time. The live version also uses recent pH and temperature history. It does not require a DO sensor as an input. The [original Model 5 notebook](notebooks/04_Model_5_Virtual_DO.ipynb) records the initial experiment.
+
+Run the desktop demonstration from the project folder on Windows with
+
+```powershell
+.\.venv\Scripts\python.exe src/live_monitor.py --demo
+```
+
+For a connected ESP32, use `--port COM3` in place of `--demo` and select the correct port. Physical hardware testing is still pending. Model 5 missed all 378 low-DO readings in the later unseen-pond test. Verify estimates using a calibrated DO meter before operational use.
+
+## Model 4 generalization audit
+
+The saved regressor achieved training MAE of 0.238 mg/L and test MAE of 0.664 mg/L on the notebook split. A fresh copy trained on earlier data from a subset of ponds achieved 0.659 mg/L on later known ponds and 0.829 mg/L on later unseen ponds. Persistence achieved 1.084 and 1.240 mg/L respectively. The train/test gap suggests some overfitting or distribution shift. The model still outperformed persistence in these tests. Independent field validation remains necessary.
+
+See the [regression audit](reports/model_4_generalization_audit.csv), [classifier audit](reports/model_4_classifier_audit.csv) and [audit script](src/audit_model_4.py). Model 4 files were left unchanged.
+
 # Project Goal
 
 AquaPredict aims to evolve from a machine-learning prototype into a practical **Smart Aquaculture decision-support system** that combines real-time sensing, forecasting, early warning, and farmer-oriented recommendations.

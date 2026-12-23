@@ -1,0 +1,10 @@
+{
+  "cutoff": "2026-01-18 08:00:00",
+  "held_out_ponds": [
+    "ara2_0f143c64",
+    "ara2_3ed4df8e",
+    "ara2_573a2826",
+    "ara2_6ca69422"
+  ],
+  "note": "Fresh regressor trained on known ponds before cutoff. Saved model evaluated on reconstructed notebook split."
+}

@@ -1,0 +1,25 @@
+{
+  "selected_model": "rf_depth8",
+  "features": [
+    "pH",
+    "Temperature (\u00b0C)",
+    "sin_hour",
+    "cos_hour"
+  ],
+  "target": "current DO (mg/L)",
+  "validation_start": "2026-01-05 18:03:23.400000",
+  "test_start": "2026-01-18 08:54:31.200000",
+  "held_out_ponds": [
+    "ara2_0f143c64",
+    "ara2_3ed4df8e",
+    "ara2_573a2826",
+    "ara2_6ca69422"
+  ],
+  "rows": {
+    "train": 28399,
+    "validation": 13901,
+    "refit_train": 42300,
+    "later_known": 12527,
+    "later_unseen": 4509
+  }
+}
