@@ -1,0 +1,36 @@
+{
+  "dataset": "Sensor Based Aquaponics Fish Pond Datasets",
+  "rows": 80925,
+  "ponds": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11
+  ],
+  "cutoff": "2021-11-15 12:15:00",
+  "features": [
+    "ph",
+    "temperature",
+    "sin_hour",
+    "cos_hour",
+    "turbidity",
+    "ph_lag15",
+    "ph_lag30",
+    "ph_lag60",
+    "temperature_lag15",
+    "temperature_lag30",
+    "temperature_lag60",
+    "turbidity_lag15",
+    "turbidity_lag30",
+    "turbidity_lag60"
+  ],
+  "target": "current DO, reported numeric scale interpreted as mg/L",
+  "screen": "temperature 10\u201340, pH 0\u201314, turbidity 0\u20131000, DO 0\u201330; retain zero DO",
+  "sampling": "last valid observation in each completed 5-minute bucket",
+  "archive_sha256": "c63d297deb862e9adb7b3cfd1a965e879b040dbc9a4bfac666d56015f81d3575"
+}

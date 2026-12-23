@@ -1,0 +1,23 @@
+{
+  "source": "Fish Welfare Initiative cleaned dataset",
+  "target": "current DO",
+  "features": [
+    "pH",
+    "Temperature (\u00b0C)",
+    "sin_hour",
+    "cos_hour",
+    "pH_15m",
+    "pH_30m",
+    "pH_45m",
+    "pH_60m",
+    "Temperature (\u00b0C)_15m",
+    "Temperature (\u00b0C)_30m",
+    "Temperature (\u00b0C)_45m",
+    "Temperature (\u00b0C)_60m"
+  ],
+  "time_cutoff": "2026-01-18 09:06:31.200000",
+  "rows": 65312,
+  "study": "https://doi.org/10.3390/app16136298",
+  "adaptation": "No DO or turbidity inputs. 15\u201360 minute lags at available sampling frequency.",
+  "normalization": "Fit scalers on training fold only; no held-out pond statistics."
+}

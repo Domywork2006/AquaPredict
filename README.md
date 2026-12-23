@@ -530,7 +530,13 @@ These features are part of the future development scope and are not yet implemen
 
 ---
 
+## Model 6 aquaponics experiment
+
+The [Model 6 abstract](reports/model_6_aquaponics/abstract.md) describes the separate Nigerian aquaponics dataset, its relevance to Kerala, and the held-out evaluation. The [notebook](notebooks/07_Model_6_Aquaponics.ipynb) and [dataset guide](data/model_6_aquaponics/README.md) accompany the research model. Model 6 has not been integrated into the ESP32-S3 sketch and is not validated for live oxygen alerts.
+
 ## Model 5 live monitoring experiment
+
+The [study-inspired Model 5 experiment](reports/model_5_study_method.md) compares a feedforward neural network with the boosted-tree model across 17 held-out ponds. The boosted tree remains the default. The experimental MLP is available in the [ESP32-S3 folder](Aqua%20Predict/README.md) and the [study notebook](notebooks/06_Model_5_Study.ipynb).
 
 The [live monitoring guide](reports/model_5_live_guide.md) covers the virtual DO estimator, its evaluation, ESP32 serial input, and field checks. The model remains experimental and is unsuitable for low-oxygen safety alerts. Open [the monitoring notebook](notebooks/05_Model_5_Live_Monitoring.ipynb) for the results.
 
